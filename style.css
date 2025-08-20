@@ -1,0 +1,59 @@
+.ayu{
+text-align: center;
+  background-color: aliceblue;
+  border: 2px solid red;
+  border-radius: 20px;
+}
+.Tesla{
+  color: red;
+  font-weight: bold;
+}
+.a{
+  color: green;
+  font-weight: bold;
+}
+s{
+  color: red;
+  font-weight: bold;
+}
+.d{
+  color:yellow;
+  font-weight: bold;
+}
+.f{
+  color: green;
+  font-weight: bold;
+}
+g{
+  color: darkgrey;
+  font-weight: bold;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+th, td {
+    border: 2px solid black;
+    padding: 8px;
+}
+thead th {
+    background-color: yellow;
+    color: red;
+    font-size: 18px;
+}
+tbody td {
+    background-color: rgb(180, 130, 255);
+    color: white;
+}
+tbody td:first-child {
+    color: white;
+    background-color: green;
+}
+tbody td:last-child {
+    color: red;}
+    .Jonatish{
+     background-color: green;
+    }
